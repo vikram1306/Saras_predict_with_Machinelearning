@@ -49,4 +49,3 @@ Training uses `gold_churn_data.csv` and replaces both model files under `app/`. 
 
 ---
 
-Based on [Saras-AI-Institute/Saras_predict_with_Machinelearning](https://github.com/Saras-AI-Institute/Saras_predict_with_Machinelearning).
