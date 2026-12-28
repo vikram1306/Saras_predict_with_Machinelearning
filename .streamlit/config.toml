@@ -1,0 +1,14 @@
+[theme]
+base="light"
+primaryColor="#08766c"
+backgroundColor="#f5f7fa"
+secondaryBackgroundColor="#e8eff3"
+textColor="#172b40"
+borderColor="#dce4ea"
+showWidgetBorder=true
+
+[client]
+toolbarMode="minimal"
+
+[browser]
+gatherUsageStats=false
